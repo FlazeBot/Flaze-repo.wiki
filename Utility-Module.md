@@ -7,7 +7,7 @@
 
 Usage: `+ping` in allowed channels.
 
-2. `+prefix` is a command which permits you to change the bot's prefix (depends on which discord server you are)
+2. `+prefix` is a command which permits you to change the bot's prefix (depends on which discord server you are)  
 
-Usage: `+prefix <new prefix>`
+Usage: `+prefix <new prefix>`  
 Character limit: 2
