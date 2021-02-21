@@ -3,7 +3,6 @@
 This wiki will permit you to know what things, stuff you need to do when you encounter a problem, in other circumstances you will find how commands and how the bot works. With a bit of time for our team to create our wiki, you will be able to find pretty much everything here.
 
 # Frequently Asked Questions (FAQ)
-he's a bunch of questions people could ask us.
 
 
 ### What does Flaze bot do ?
