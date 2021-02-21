@@ -1,6 +1,3 @@
-# Flaze - Utility Module
-
-
 ### Commands 
 
 1. `+ping` is a command that allows you to see how much latency the bot currently have, it also displays the bot's uptime.
