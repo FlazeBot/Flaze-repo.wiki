@@ -9,10 +9,10 @@ Character limit: 2
 
 2. `adminrank` option allows you to set a rank to admin. For example you can create a rank called "Administrator" and make it administrator so people with this rank will be able to use admin commands.
 
-Usage: `+settings adminrank <rank>`
-Example: `+settings adminrank Administrator`
+Usage: `+settings adminrank <rank>`  
+Example: `+settings adminrank Administrator`  
 
-3. `modrank` option allows you to set a rank to moderator. For example you can create a rank called "Moderator" and make it moderator so people with this rank will be able to use moderator commands.
+3. `modrank` option allows you to set a rank to moderator. For example you can create a rank called "Moderator" and make it moderator so people with this rank will be able to use moderator commands.  
 
-Usage: `+settings modrank <rank>`
-Example: `+settings modrank Moderator`
+Usage: `+settings modrank <rank>`  
+Example: `+settings modrank Moderator`  
