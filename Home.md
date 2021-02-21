@@ -1,8 +1,8 @@
 # Welcome to the official Flaze Bot wiki !
 
-This wiki will permit you to know what things, stuff you need to do when you encounter a problem, in other circumstances you will find how commands and how the bot works. With a bit of time for our team to create our wiki, you will be able to find pretty much everything here.
+This wiki will permit you to know what things, stuff you need to do when you encounter a problem, in other circumstances you will find how commands and how the bot works. With a bit of time for our team to create our wiki, you will be able to find pretty much everything here.  
 
-# Frequently Asked Questions (FAQ)
+## Frequently Asked Questions (FAQ)
 
 
 ### What does Flaze bot do ?
