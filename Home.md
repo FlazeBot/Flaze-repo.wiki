@@ -21,4 +21,4 @@ Flaze bot is currently being coded in discord.py and will be able to work with s
 Actually, chredeur is the Project Leader, he is the one who takes decisions and also the one who codes the bot.
 He is helped by a person called BENZOOgataga, someone who is a sort of "Developer Helper", he makes the messages and make a lot of suggestions to the Project Leader. He also manages the "main" Discord server (which is a support server)
 
-Previous Page | [Next Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page)
+[Previous Page](https://github.com/FlazeBot/docs/wiki/Credits) | [Next Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page)
