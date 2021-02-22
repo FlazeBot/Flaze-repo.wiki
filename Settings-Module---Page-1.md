@@ -16,3 +16,5 @@ Example: `+settings adminrank Administrator`
 
 Usage: `+settings modrank <rank>`  
 Example: `+settings modrank Moderator`  
+
+[Previous Page](https://github.com/FlazeBot/docs/wiki/Settings-Module) | Next Page
