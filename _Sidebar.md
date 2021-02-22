@@ -1,4 +1,4 @@
- ![Flaze](docs/images/logo.png)
+ ![Flaze Wiki](https://github.com/FlazeBot/docs/blob/main/docs/images/logo.png)\n\n%s
 * [Home](https://github.com/FlazeBot/docs/wiki)
  * Settings Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Settings-Module)
