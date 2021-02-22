@@ -1,3 +1,3 @@
 Main Page
 
-Previous Page | [Next Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Page-1)
+[Previous Page](https://github.com/FlazeBot/docs/wiki) | [Next Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Page-1)
