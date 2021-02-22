@@ -6,3 +6,4 @@
  * Utility Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Utility-Module---Main-Page)
      * [Page 1](https://github.com/FlazeBot/docs/wiki/Utility-Module---Page-1)
+ * Credits
