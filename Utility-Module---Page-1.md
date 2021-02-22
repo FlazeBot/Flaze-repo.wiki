@@ -5,4 +5,4 @@
 Usage: `+ping` in allowed channel(s).  
 Example: `+ping` in #commands (commands channel being a whitelisted channel)
 
-[<](https://github.com/FlazeBot/docs/wiki/Settings-Module)                [>](https://github.com/FlazeBot/docs/wiki/Settings-Module)
+[<](https://github.com/FlazeBot/docs/wiki/Settings-Module) PAGE [>](https://github.com/FlazeBot/docs/wiki/Settings-Module)
