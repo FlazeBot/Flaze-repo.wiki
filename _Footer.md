@@ -1,1 +1,0 @@
-Cordially, the Wiki Team.
