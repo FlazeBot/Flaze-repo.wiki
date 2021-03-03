@@ -9,5 +9,5 @@
  * Logs Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page)
      * [Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands)
-     * [Events]()
+     * [Events](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Events)
  * [Credits](https://github.com/FlazeBot/docs/wiki/Credits)
