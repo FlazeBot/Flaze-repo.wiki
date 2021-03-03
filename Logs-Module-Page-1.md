@@ -6,7 +6,7 @@
 
 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
   
-Example:  `+logs edit <mode> <channel 1> [channel 2]`
+Example:  `+logs edit <mode> <channel 1> [channel 2]`  
 Note: **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` !
 Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id.
 
