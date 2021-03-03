@@ -2,12 +2,12 @@
 * [Home](https://github.com/FlazeBot/docs/wiki)
  * Settings Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page)
-     * [Commands](https://github.com/FlazeBot/docs/wiki/Settings-Module---Page-1)
+     * [Commands](https://github.com/FlazeBot/docs/wiki/Settings-Module-Commands)
  * Utility Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Utility-Module---Main-Page)
-     * [Commands](https://github.com/FlazeBot/docs/wiki/Utility-Module---Page-1)
+     * [Commands](https://github.com/FlazeBot/docs/wiki/Utility-Module-Commands)
  * Logs Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page)
-     * [Commands](https://github.com/FlazeBot/docs/wiki/Logs-Module-Page-1)
+     * [Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands)
      * [Events]()
  * [Credits](https://github.com/FlazeBot/docs/wiki/Credits)
