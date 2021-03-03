@@ -1,4 +1,4 @@
-### Events - This page will bu updated later
+### Events - This page will be updated later
 
 #### 1. `Message delete` 
 
