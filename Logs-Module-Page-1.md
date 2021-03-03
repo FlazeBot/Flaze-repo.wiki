@@ -1,10 +1,10 @@
 ### Commands
 
-1. `+logs enable` is a command which allows you to enable the logs module, you need to perform this command to start logging actions !
+## 1. `+logs enable` is a command which allows you to enable the logs module, you need to perform this command to start logging actions !
 
-2. `+logs disable` is a command which allows you to disable the logs module.
+## 2. `+logs disable` is a command which allows you to disable the logs module.
 
-3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
+## 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
   
 Example:  `+logs edit <mode> <channel 1> [channel 2]`  
  * **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` !  
@@ -12,9 +12,9 @@ Example:  `+logs edit <mode> <channel 1> [channel 2]`
  * If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
 
 
-4. `+logs info` can display your server's configuration, so you can see what channel is configured as "log" channel and in which mode the logs module is set !
+## 4. `+logs info` can display your server's configuration, so you can see what channel is configured as "log" channel and in which mode the logs module is set !
 
-5. `+logs` is a command you need to perform after you executed the `enable` command (see first point), it will allow you to configure the logs module.
+## 5. `+logs` is a command you need to perform after you executed the `enable` command (see first point), it will allow you to configure the logs module.
 Note: You just need to type this command and the bot will start asking you questions.
 
  * Flaze doesn't take channels in [#channel](https://i.imgur.com/35FasFk.png) form, you need to specify the name without the # or you can specify the channel id.  
