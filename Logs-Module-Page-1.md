@@ -23,4 +23,4 @@ Note: You just need to type this command and the bot will start asking you quest
 
 ### Events
 
-[Previous Page] | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
+[Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
