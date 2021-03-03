@@ -1,6 +1,6 @@
 # Welcome to the official Flaze Bot wiki !
 
-This documentation will permit you to know what things, stuff you need to do when you encounter a problem, in other terms you will find how commands and how the bot works. With a bit of time for our team to create our wiki, you will be able to find pretty much everything here.  
+This documentation will permit you to know what things, stuff you need to do when you encounter a problem, in other terms you will find how commands and how the bot works. With a bit of time, you will be able to find pretty much everything here.  
 
 ### Before we start
 * You will find words such as "whitelisted" channels, what we mean by that is a channel being whitelisted by Flaze bot, it's a channel where users are allowed to type commands and use Flaze bot.
