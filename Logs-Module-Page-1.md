@@ -61,7 +61,7 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
 #### 11. `Guild updated`
 
- * `Region updated`
+ * `Guild Region updated`
 
  * `Guild name changed`
 
@@ -89,8 +89,10 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
 #### 13. `Member leave`
 
-#### 14. `Guild channel deleted`
+#### 14. `Channel deleted`
 
-#### 15. `Guild channel created`
+#### 15. `Channel created`
+
+#### 16. `Channel updated`
 
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
