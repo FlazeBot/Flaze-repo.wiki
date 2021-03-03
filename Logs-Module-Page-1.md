@@ -19,6 +19,6 @@ Note: You just need to type this command and the bot will start asking you quest
 
  * Flaze doesn't take channels in [#channel](https://i.imgur.com/35FasFk.png) form, you need to specify the name without the # or you can specify the channel id.  
  * If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
- * If you to change your logs configuration, please see third point which concerning `logs edit` command.
+ * If you to change your logs configuration, please see [third point] which concerning `logs edit` command.
 
 ### Events
