@@ -9,8 +9,8 @@
 Example: `+logs edit moderation logs`
 Note: Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id. 
 Syntax: 
-  * `+logs edit multi <moderation channel> <log channel>` - Moderation actions will be logged in the `<moderation channel>`
-  * `+logs edit single <log channel>` - All actions will be logged in the same channel
+* `+logs edit multi <moderation channel> <log channel>` - Moderation actions will be logged in the `<moderation channel>`
+* `+logs edit single <log channel>` - All actions will be logged in the same channel
 
 4. `+logs info` can display your server's configuration, so you can see what channel is configured as "log" channel and in which mode the logs module is set !
 
