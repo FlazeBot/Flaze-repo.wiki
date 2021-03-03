@@ -8,5 +8,5 @@
      * [Page 1](https://github.com/FlazeBot/docs/wiki/Utility-Module---Page-1)
  * Logs Module
    * [Main Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page)
-     * [Page 1](https://example.com/)
+     * [Page 1](https://github.com/FlazeBot/docs/wiki/Logs-Module-Page-1)
  * [Credits](https://github.com/FlazeBot/docs/wiki/Credits)
