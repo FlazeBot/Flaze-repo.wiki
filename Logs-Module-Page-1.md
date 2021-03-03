@@ -4,7 +4,7 @@
 
 #### 2. `+logs disable` is a command which allows you to disable the logs module.
 
-###" 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
+#### 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
   
 Example:  `+logs edit <mode> <channel 1> [channel 2]`  
  * **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` !  
