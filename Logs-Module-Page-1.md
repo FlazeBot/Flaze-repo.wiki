@@ -7,7 +7,7 @@
 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
   
 Example:  `+logs edit <mode> <channel 1> [channel 2]`  
-Note: **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` ! Other thing, Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id. If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
+Note: **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` ! • Other thing, Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id. If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
 
 4. `+logs info` can display your server's configuration, so you can see what channel is configured as "log" channel and in which mode the logs module is set !
 
