@@ -8,7 +8,7 @@
   
 Example:  `+logs edit <mode> <channel 1> [channel 2]`  
  * **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` !  
- * Other thing, Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id.  
+ * Other thing, Flaze doesn't take channels in [#channel](https://i.imgur.com/35FasFk.png) form, you need to specify the name without the # or you can specify the channel id.  
  * If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
 
 
