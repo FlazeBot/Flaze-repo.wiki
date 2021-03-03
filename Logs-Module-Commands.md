@@ -21,4 +21,4 @@ Note: You just need to type this command and the bot will start asking you quest
  * If you want to use `multi` mode, please take note that `<channel 1>` will be used as your moderation channel, all moderation actions will be logged in that channel.
  * If you to change your logs configuration, please see [third point](https://github.com/FlazeBot/docs/wiki/Logs-Module-Page-1#3-logs-edit-allows-you-to-edit-the-logs-channel-whether-its-in-single-or-multi-mode) concerning `logs edit` command.
 
-[Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
+[Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Events)
