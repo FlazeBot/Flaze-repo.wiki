@@ -23,4 +23,36 @@ Note: You just need to type this command and the bot will start asking you quest
 
 ### Events
 
+#### 1. `Message delete` 
+
+#### 2. `Message edited`
+
+#### 3. `Member updated`
+
+ * `Name updated`
+
+ * `Role updated`
+
+#### 4. `Invite created`
+
+#### 5. `Invite deleted`
+
+#### 6. `Member banned`
+
+Prend en charge les logs discord ainsi que les commande de Flaze
+
+#### 7. `Member unbanned` 
+
+Prend en charge les logs discord ainsi que les commande de Flaze
+
+#### 8. `Role updated`
+
+ * `Color changed`
+
+ * `Hoist changed`
+
+ * `Mentionnable`
+
+ * `Permission changes`
+
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
