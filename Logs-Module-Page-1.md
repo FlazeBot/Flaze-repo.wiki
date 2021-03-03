@@ -5,12 +5,10 @@
 2. `+logs disable` is a command which allows you to disable the logs module.
 
 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
-
-Usage: `+logs edit multi moderation logs`
-Note: Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id.   
-Examples:  
-`+logs edit multi <moderation channel> <log channel>` - Moderation actions will be logged in the `<moderation channel>`
-`+logs edit single <log channel>` - All actions will be logged in the same channel
+  
+Example:  `+logs edit <mode> <channel 1> [channel 2]`
+Note: **Warning**, the `logs edit` option has two `<mode>`, single and multi ! If you want to use `[channel 2]`, you need to specify `logs edit multi` !
+Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id.
 
 4. `+logs info` can display your server's configuration, so you can see what channel is configured as "log" channel and in which mode the logs module is set !
 
