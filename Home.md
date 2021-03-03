@@ -3,9 +3,8 @@
 This wiki will permit you to know what things, stuff you need to do when you encounter a problem, in other circumstances you will find how commands and how the bot works. With a bit of time for our team to create our wiki, you will be able to find pretty much everything here.  
 
 ### Before we start
-You will find words such as "whitelisted" channels, what we mean by that is a channel being whitelisted by Flaze bot, it's a channel where users are allowed to type commands and use Flaze bot.
-
-What we mean by module is a file. For example Utility Module is a file called utility.py
+* You will find words such as "whitelisted" channels, what we mean by that is a channel being whitelisted by Flaze bot, it's a channel where users are allowed to type commands and use Flaze bot.
+* What we mean by module is a file. For example Utility Module is a file called utility.py
 
 ## Frequently Asked Questions (FAQ)
 
