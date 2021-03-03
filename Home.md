@@ -11,7 +11,7 @@ This wiki will permit you to know what things, stuff you need to do when you enc
 
 ### What does Flaze bot do ?
 
-At the moment, Flaze bot is just an idea, a projet who will help discord servers in any way possible, but, for now our Discord bot is under development.
+At the moment, Flaze bot is just an idea, a projet who will help discord servers in any way possible, but for now our Discord bot is under hard development.
 
 ### In which language does Flaze bot is coded ?
 
