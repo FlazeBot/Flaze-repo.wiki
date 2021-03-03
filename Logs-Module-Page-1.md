@@ -17,4 +17,6 @@ Example:  `+logs edit <mode> <channel 1> [channel 2]`
 5. `+logs` is a command you need to perform after you executed the `enable` command (see first point), it will allow you to configure the logs module.
 Note: You just need to type this command and the bot will start asking you questions.
 
+ * Flaze doesn't take channels in [#channel](https://i.imgur.com/35FasFk.png) form, you need to specify the name without the # or you can specify the channel id.  
+
 ### Events
