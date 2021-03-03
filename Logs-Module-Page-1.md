@@ -55,4 +55,34 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
  * `Permission changes`
 
+#### 9. `Guild role created`
+
+#### 10. `Guild role deleted`
+
+#### 11. `Guild updated`
+
+ * `Region updated`
+
+ * `Guild name changed`
+
+ * `Guild icon changed`
+
+ * `AFK Channel name changed`
+
+ * `AFK Timeout changed`
+
+ * `Description changed` - Bêta
+
+ * `Verification level changed`
+
+ * `Explicit content filter`
+
+ * `Default notification changed`
+
+ * `System channel`
+
+ * `Join notifications`
+
+ * `Premium Subscriptions`
+
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
