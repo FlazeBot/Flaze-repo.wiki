@@ -22,3 +22,5 @@ Note: You just need to type this command and the bot will start asking you quest
  * If you to change your logs configuration, please see [third point](https://github.com/FlazeBot/docs/wiki/Logs-Module-Page-1#3-logs-edit-allows-you-to-edit-the-logs-channel-whether-its-in-single-or-multi-mode) concerning `logs edit` command.
 
 ### Events
+
+[Previous Page] | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
