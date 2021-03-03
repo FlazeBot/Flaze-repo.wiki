@@ -7,8 +7,8 @@
 3. `+logs edit` allows you to edit the logs channel (whether it's in single or multi mode)
 
 Example: `+logs edit moderation logs`
-Note: Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id. 
-Syntax: 
+Note: Flaze doesn't take channels in #channel form, you need to specify the name without the # or you can specify the channel id.   
+Syntax:  
 - `+logs edit multi <moderation channel> <log channel>` - Moderation actions will be logged in the `<moderation channel>`
 - `+logs edit single <log channel>` - All actions will be logged in the same channel
 
