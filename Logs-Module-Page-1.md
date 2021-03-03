@@ -85,4 +85,12 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
  * `Premium Subscriptions`
 
+#### 12. `Member joined`
+
+#### 13. `Member leave`
+
+#### 14. `Guild channel deleted`
+
+#### 15. `Guild channel created`
+
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Logs-Module-Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Credits)
