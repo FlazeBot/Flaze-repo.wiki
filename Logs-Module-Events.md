@@ -66,9 +66,9 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
 #### 13. `Member leave`
 
-#### 14. `Channel deleted`
+#### 14. `Channel created`
 
-#### 15. `Channel created`
+#### 15. `Channel deleted`
 
 #### 16. `Channel updated`
 
