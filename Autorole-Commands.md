@@ -14,7 +14,7 @@
 ───────────────────────────────────────────────────────
 * `remove` - Remove a rank from the autorole system.
   * Usage: `+autorole remove <number>`
-  * Note: `<number>` is shown in `status`.
+  * Note: `<number>` is shown in [status](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot2.png).
 
 ───────────────────────────────────────────────────────
 * `edit` - Edit the autorole system.
