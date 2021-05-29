@@ -2,18 +2,23 @@
 
 ───────────────────────────────────────────────────────
 * `join enable` - Enables the welcome join system.
+  * Usage: `+welcome join enable`
 
 ───────────────────────────────────────────────────────
 * `join disable` - Disables the welcome join system.
+  * Usage: `+welcome join disable`
 
 ───────────────────────────────────────────────────────
 * `join channel` - Sends a given message to a given channel.
+  * Usage: `+welcome join channel <channel>`
 
 ───────────────────────────────────────────────────────
 * `join edit` - Edit the welcome join message.
+  * Usage: `+welcome join edit`
 
 ───────────────────────────────────────────────────────
 * `join preview` - Allows you to preview the welcome join message.
+  * Usage: `+welcome join preview`
 
 ───────────────────────────────────────────────────────
 
