@@ -29,9 +29,11 @@ specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `leave enable` - Enables the welcome leave system.
+  * Usage: `+welcome leave enable`
 
 ───────────────────────────────────────────────────────
 * `leave disable` - Disables the welcome leave system.
+  * Usage: `+welcome leave disable`
 
 ───────────────────────────────────────────────────────
 * `leave channel` - Sends a given message to a given channel.
@@ -46,5 +48,6 @@ specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `leave preview` - Allows you to preview the welcome leave message.
+  * Usage: `+welcome leave preview`
 
 ───────────────────────────────────────────────────────
