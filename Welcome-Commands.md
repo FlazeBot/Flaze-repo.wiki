@@ -11,6 +11,7 @@
 ───────────────────────────────────────────────────────
 * `join channel` - Sends a given message to a given channel.
   * Usage: `+welcome join channel <channel>`
+  * Note: Flaze does not take [this format](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot4.png)
 
 ───────────────────────────────────────────────────────
 * `join edit` - Edit the welcome join message.
