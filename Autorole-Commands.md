@@ -26,3 +26,5 @@
   * Usage: `+autorole status`
 
 ───────────────────────────────────────────────────────
+
+[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands) | [Next Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Credits)
