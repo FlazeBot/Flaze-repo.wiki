@@ -1,3 +1,5 @@
+Note: Settings module is available only to the Discord owner and the Administrators (see `adminrank` option in the [Settings](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands))
+
 ### Join Section
 
 ───────────────────────────────────────────────────────
