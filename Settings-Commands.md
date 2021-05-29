@@ -30,6 +30,4 @@
   * Limit: `1` second to `300` seconds.
   * Note: If you input `0` or `none`, the bot will disable deletafter option.
 
-───────────────────────────────────────────────────────
-
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Utility-Module---Main-Page)
