@@ -1,19 +1,20 @@
 ───────────────────────────────────────────────────────
 * `enable` - Enables the autorole system.
-  * Usage: 
+  * Usage: `+autorole enable`
 
 ───────────────────────────────────────────────────────
 * `disable` - Disables the autorole system.
-  * Usage: 
+  * Usage: `+autorole disable`
 
 ───────────────────────────────────────────────────────
 * `add` - Add a rank to the autorole system
-  * Usage: 
+  * Usage: `+autorole add <rank>`
   * Note: See `status` to see which roles you have setup
 
 ───────────────────────────────────────────────────────
 * `remove` - Remove a rank from the autorole system.
-  * Usage: 
+  * Usage: `+autorole remove <number>`
+  * Note: `<number>` is shown in `status`.
 
 ───────────────────────────────────────────────────────
 * `edit` - Edit the autorole system.
