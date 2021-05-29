@@ -18,7 +18,7 @@
 
 ───────────────────────────────────────────────────────
 * `edit` - Edit the autorole system.
-  * Usage: 
+  * Usage: `+autorole edit <number> <rank>`
 
 ───────────────────────────────────────────────────────
 * `status` - Shows the roles you have setup.
