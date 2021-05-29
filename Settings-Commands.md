@@ -1,4 +1,4 @@
-* Note: Settings module is available only to Administrators (see `adminrank` option)
+Note: Settings module is available only to Administrators (see `adminrank` option)
 
 ───────────────────────────────────────────────────────
 * `info` - Display information of the settings module.
