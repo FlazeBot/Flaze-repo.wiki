@@ -2,6 +2,10 @@
 ### Settings
 
 ───────────────────────────────────────────────────────
+* `info` - Display information of the settings module.
+  * Usage: `+settings info`
+
+───────────────────────────────────────────────────────
 * `prefix` - Allows you to change the bot's prefix.
   * Usage: `+settings prefix <new prefix>`
 
