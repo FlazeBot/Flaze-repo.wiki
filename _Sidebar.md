@@ -1,4 +1,8 @@
 ![Flaze Wiki](https://github.com/FlazeBot/docs/blob/main/docs/images/logo64x64.png)
 * [Home](https://github.com/FlazeBot/docs/wiki)
-  * Sidebar is being rebuilded.
- * [Credits](https://github.com/FlazeBot/docs/wiki/Credits)
+  * [Autorole Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Autorole-Commands)
+  * [Logs Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands)
+  * [Logs Events](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Events)
+  * [Settings Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands)
+  * [Welcome Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Welcome-Commands)
+    * [Credits]()
