@@ -20,5 +20,8 @@
   * Note: Flaze does not take [this format](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot.png).
 
 ───────────────────────────────────────────────────────
+* `language` - Allows the administrators of the server to change the language.
+  * Usage: `+settings language <language>`
+  * Languages: `en, fr`
 
 [Previous Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Utility-Module---Main-Page)
