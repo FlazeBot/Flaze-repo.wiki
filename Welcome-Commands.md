@@ -1,37 +1,37 @@
 ### Join Section
 
 ───────────────────────────────────────────────────────
-* `join enable` - 
+* `join enable` - Enables the welcome join system.
 
 ───────────────────────────────────────────────────────
-* `join disable` -
+* `join disable` - Disables the welcome join system.
 
 ───────────────────────────────────────────────────────
-* `join channel` - 
+* `join channel` - Sends a given message to a given channel.
 
 ───────────────────────────────────────────────────────
-* `join edit` - 
+* `join edit` - Edit the welcome join message.
 
 ───────────────────────────────────────────────────────
-* `join preview` -
+* `join preview` - Allows you to preview the welcome join message.
 
 ───────────────────────────────────────────────────────
 
 ### Leave Section
 
 ───────────────────────────────────────────────────────
-* `leave enable` - 
+* `leave enable` - Enables the welcome leave system.
 
 ───────────────────────────────────────────────────────
-* `leave disable` - 
+* `leave disable` - Disables the welcome leave system.
 
 ───────────────────────────────────────────────────────
-* `leave channel` -
+* `leave channel` - Sends a given message to a given channel.
 
 ───────────────────────────────────────────────────────
-* `leave edit` - 
+* `leave edit` - Edit the welcome leave message.
 
 ───────────────────────────────────────────────────────
-* `leave preview` -
+* `leave preview` - Allows you to preview the welcome leave message.
 
 ───────────────────────────────────────────────────────
