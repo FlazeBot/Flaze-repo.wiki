@@ -35,6 +35,7 @@ specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `leave channel` - Sends a given message to a given channel.
+  * Usage: `+welcome leave channel <channel>`
   * Note: Flaze does not take [this format](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot4.png)
 
 ───────────────────────────────────────────────────────
