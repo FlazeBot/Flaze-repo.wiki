@@ -1,5 +1,5 @@
 ### Credits
 
 #### Lead Developer - `chredeur`
-#### Lead Administrator - `BENZOOgataga`
+#### Lead Administrator, Translator - `BENZOOgataga`
 #### Translator - `Belauror`
