@@ -1,4 +1,4 @@
-![Flaze Wiki](https://github.com/FlazeBot/docs/blob/main/docs/images/logo64x64.png)
+![Flaze Wiki](https://github.com/FlazeBot/docs/blob/main/docs/images/logo64x64p.png)
 * [Home](https://github.com/FlazeBot/docs/wiki)
   * [Autorole Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Autorole-Commands)
   * [Logs Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands)
