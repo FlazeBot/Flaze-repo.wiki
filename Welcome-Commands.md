@@ -34,6 +34,7 @@
 
 ───────────────────────────────────────────────────────
 * `leave channel` - Sends a given message to a given channel.
+  * Note: Flaze does not take [this format](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot4.png)
 
 ───────────────────────────────────────────────────────
 * `leave edit` - Edit the welcome leave message.
