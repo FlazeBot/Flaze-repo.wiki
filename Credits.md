@@ -1,5 +1,15 @@
 ### Credits
 
-#### Lead Developer - `chredeur`
-#### Lead Administrator, Translator - `BENZOOgataga`
-#### Translator - `Belauror`
+#### `chredeur`
+* Lead Developer
+* Lead Manager
+* Project Leader
+
+#### `BENZOOgataga`
+* Lead Administrator
+* Lead Translator
+* Manager
+
+#### `Belauror`
+* Translator
+* Helper
