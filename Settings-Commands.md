@@ -31,4 +31,4 @@ Note: Settings module is available only to the Discord owner and the Administrat
 
 ───────────────────────────────────────────────────────
 
-[Previous Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page) | [Next Page](https://github.com/FlazeBot/docs/wiki/Utility-Module---Main-Page)
+[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Events) | [Next Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Welcome-Commands)
