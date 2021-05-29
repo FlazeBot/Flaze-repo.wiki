@@ -5,4 +5,4 @@
   * [Logs Events](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Events)
   * [Settings Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands)
   * [Welcome Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Welcome-Commands)
-    * [Credits]()
+    * [Credits](https://github.com/FlazeBot/Flaze-documentation/wiki/Credits)
