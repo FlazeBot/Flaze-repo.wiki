@@ -19,9 +19,10 @@
 ───────────────────────────────────────────────────────
 * `edit` - Edit the autorole system.
   * Usage: `+autorole edit <number> <rank>`
+  * Note: Flaze does not take [this format](https://raw.githubusercontent.com/FlazeBot/Flaze-documentation/main/docs/images/screenshot.png).
 
 ───────────────────────────────────────────────────────
 * `status` - Shows the roles you have setup.
-  * Usage: 
+  * Usage: `+autorole status`
 
 ───────────────────────────────────────────────────────
