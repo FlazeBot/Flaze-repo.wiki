@@ -54,4 +54,4 @@ specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 
-[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands) | [Next Page](https://github.com/FlazeBot/docs/wiki)
+[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands) | [Go to Home page](https://github.com/FlazeBot/docs/wiki)
