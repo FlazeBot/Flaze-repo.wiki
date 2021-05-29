@@ -53,3 +53,5 @@ specify arguments in the command directly.
   * Usage: `+welcome leave preview`
 
 ───────────────────────────────────────────────────────
+
+[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands) | [Next Page](https://github.com/FlazeBot/docs/wiki)
