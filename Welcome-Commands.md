@@ -16,7 +16,8 @@
 ───────────────────────────────────────────────────────
 * `join edit` - Edit the welcome join message.
   * Usage: `+welcome join edit`
-  * Note: This command will open the welcome join message editor. No need to specify arguments in the command directly.
+  * Note: This command will open the welcome join message editor. 
+          No need to specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `join preview` - Allows you to preview the welcome join message.
