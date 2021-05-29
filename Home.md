@@ -2,10 +2,6 @@
 
 This documentation will permit you to know what things, stuff you need to do when you encounter a problem, in other terms you will find how commands and how the bot works. With a bit of time, you will be able to find pretty much everything here.  
 
-### Before we start
-* You will find words such as "whitelisted" channels, what we mean by that is a channel being whitelisted by Flaze bot, it's a channel where users are allowed to type commands and use Flaze bot.
-* What we mean by module is a file. For example Utility Module is a file called utility.py
-
 ## Frequently Asked Questions (FAQ)
 
 
@@ -19,7 +15,7 @@ Flaze bot is currently being coded in discord.py and will be able to work with s
 
 ### Who works on what ?
 
-Actually, chredeur is the Project Leader, he is the one who takes decisions and also the one who codes the bot.
+Actually, chredeur is the Lead Developer, he is the one who takes decisions and also the one who codes the bot.
 He is helped by a person called BENZOOgataga, someone who is a sort of "Developer Helper", he makes the messages and make a lot of suggestions to the Project Leader. He also manages the "main" Discord server (which is a support server)
 
 [Get to the latest page](https://github.com/FlazeBot/docs/wiki/Credits) | [Next Page](https://github.com/FlazeBot/docs/wiki/Settings-Module---Main-Page)
