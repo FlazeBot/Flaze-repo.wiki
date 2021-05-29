@@ -40,6 +40,9 @@ specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `leave edit` - Edit the welcome leave message.
+  * Usage: `+welcome leave edit`
+  * Note: This command will open the welcome leave message editor. No need to  
+specify arguments in the command directly.
 
 ───────────────────────────────────────────────────────
 * `leave preview` - Allows you to preview the welcome leave message.
