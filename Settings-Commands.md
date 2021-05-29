@@ -25,7 +25,7 @@
   * Languages: `en`, `fr`
 
 ───────────────────────────────────────────────────────
-* `deleteafter` - Automates the deletion of the bot messages after a certain time.
+* `deleteafter` - Automates the deletion of the bot messages after a given time.
   * Usage: `+settings deletafter <seconds>`
   * Limit: `1` second to `300` seconds.
   * Note: If you input `0` or `none`, the bot will disable deletafter option.
