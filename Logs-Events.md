@@ -72,4 +72,4 @@ Prend en charge les logs discord ainsi que les commande de Flaze
 
 #### 16. `Channel updated`
 
-[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Module-Commands) | [Next Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands)
+[Previous Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Commands) | [Next Page](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands)
