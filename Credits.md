@@ -1,5 +1,3 @@
-### Credits
-
 #### `chredeur`
 * Lead Developer
 * Project Leader
