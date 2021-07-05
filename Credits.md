@@ -2,7 +2,6 @@
 
 #### `chredeur`
 * Lead Developer
-* Lead Manager
 * Project Leader
 
 #### `BENZOOgataga`
