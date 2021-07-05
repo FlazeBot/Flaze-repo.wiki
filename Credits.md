@@ -8,7 +8,7 @@
 #### `BENZOOgataga`
 * Lead Administrator
 * Lead Translator
-* Manager
+* Project Assistant
 
 #### `Belauror`
 * Translator
