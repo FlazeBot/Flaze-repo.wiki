@@ -1,8 +1,3 @@
 ![Flaze Wiki](https://github.com/FlazeBot/docs/blob/main/docs/images/logo64x64p.png)
 * [Home](https://github.com/FlazeBot/docs/wiki)
-  * [Autorole Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Autorole-Commands)
-  * [Logs Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Commands)
-  * [Logs Events](https://github.com/FlazeBot/Flaze-documentation/wiki/Logs-Events)
-  * [Settings Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Settings-Commands)
-  * [Welcome Commands](https://github.com/FlazeBot/Flaze-documentation/wiki/Welcome-Commands)
 * [Credits](https://github.com/FlazeBot/Flaze-documentation/wiki/Credits)
